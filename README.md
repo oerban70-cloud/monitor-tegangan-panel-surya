@@ -8,7 +8,7 @@ aman dibaca ADC. Layar menampilkan tegangannya besar-besar, plus status
 RENDAH / BAIK / PENUH dan lampu LED merah-hijau.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/PGtTjh4DapE
 
 ## Komponen
 
