@@ -1,4 +1,9 @@
 /*
+ * Video YouTube (Short): https://youtube.com/shorts/PGtTjh4DapE
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
+/*
  * Monitor Tegangan Panel Surya — ESP32 + Pembagi Tegangan + OLED SSD1306
  *
  * Menampilkan tegangan panel surya di layar OLED 128x64, lengkap dengan
